@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Direct PDF Download – Settings</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+  <h1>Direct PDF Download</h1>
+
+  <section>
+    <h2>Download immediately</h2>
+    <label class="toggle"><input type="checkbox" id="epdf">
+      <span>ePDF reader links and pages <code>/doi/epdf/…</code></span></label>
+    <label class="toggle"><input type="checkbox" id="pdf">
+      <span>PDF links on publisher pages <code>/doi/pdf/…</code></span></label>
+    <p class="hint">Files go to the folder set in Safari › Settings › General › File download location.</p>
+  </section>
+
+  <section>
+    <h2>Add a site it missed</h2>
+    <p>Give both addresses for the <strong>same article</strong>. The extension works out the rule for the rest of the site.</p>
+    <form id="add">
+      <label for="viewer">Reader page address</label>
+      <input id="viewer" type="url" required placeholder="https://journal.example/reader/12345" autocomplete="off">
+      <label for="direct">Direct PDF address</label>
+      <input id="direct" type="url" required placeholder="https://journal.example/files/12345.pdf" autocomplete="off">
+      <div id="preview" role="status"></div>
+      <button type="submit" id="save" disabled>Add rule</button>
+    </form>
+  </section>
+
+  <section id="rules-section">
+    <h2>Your rules</h2>
+    <ul id="rules"></ul>
+    <p id="no-rules" class="hint">None yet.</p>
+  </section>
+</main>
+<script src="rules.js"></script>
+<script src="options.js"></script>
+</body>
+</html>
