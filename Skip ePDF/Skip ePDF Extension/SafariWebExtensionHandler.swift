@@ -1,6 +1,6 @@
 //
 //  SafariWebExtensionHandler.swift
-//  Direct PDF Download Extension
+//  Skip ePDF Extension
 //
 //  Created by Chat Wacharamanotham on 24.12.2026.
 //

@@ -1,4 +1,4 @@
-# Direct PDF Download
+# Skip ePDF
 
 A Safari extension that skips publishers' ePDF readers and saves the PDF straight to your download folder.
 
@@ -11,8 +11,8 @@ A Safari extension that skips publishers' ePDF readers and saves the PDF straigh
 
 Needs Xcode with an Apple ID (a free one is enough) and an Apple Development certificate: Xcode › Settings › Apple Accounts › Manage Certificates › + › Apple Development.
 
-1. Double-click `Ω build Direct PDF Download.command`. It installs the app into `~/Applications` and opens it.
-2. In Safari › Settings › Extensions, turn on **Direct PDF Download** and allow it on every website.
+1. Double-click `Ω build Skip ePDF.command`. It installs the app into `~/Applications` and opens it.
+2. In Safari › Settings › Extensions, turn on **Skip ePDF** and allow it on every website.
 3. In Safari › Settings › Websites › Downloads, set "When visiting other websites" to **Allow**. Otherwise Safari may ask once per site.
 
 The certificate lasts one year. After that, create a new one and build again.

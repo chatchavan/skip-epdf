@@ -1,6 +1,6 @@
 //
 //  AppDelegate.swift
-//  Direct PDF Download
+//  Skip ePDF
 //
 //  Created by Chat Wacharamanotham on 24.12.2026.
 //

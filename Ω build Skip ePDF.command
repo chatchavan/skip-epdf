@@ -4,7 +4,7 @@
 cd "$(dirname "$0")" || exit 1
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 
-name="Direct PDF Download"
+name="Skip ePDF"
 built="build/Build/Products/Release/$name.app"
 target="$HOME/Applications/$name.app"
 lsregister=/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister

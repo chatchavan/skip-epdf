@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "Direct PDF Download",
+  "name": "Skip ePDF",
   "version": "1.0.0",
   "description": "Downloads the PDF directly from publishers' ePDF reader and PDF links.",
   "icons": { "48": "icons/icon-48.png", "96": "icons/icon-96.png", "128": "icons/icon-128.png", "256": "icons/icon-256.png", "512": "icons/icon-512.png" },
   "permissions": ["storage"],
   "background": { "service_worker": "background.js" },
-  "action": { "default_title": "Direct PDF Download settings", "default_icon": { "48": "icons/icon-48.png", "96": "icons/icon-96.png" } },
+  "action": { "default_title": "Skip ePDF settings", "default_icon": { "48": "icons/icon-48.png", "96": "icons/icon-96.png" } },
   "options_ui": { "page": "options.html" },
   "content_scripts": [
     { "matches": ["http://*/*", "https://*/*"], "js": ["rules.js", "content.js"], "run_at": "document_start" }

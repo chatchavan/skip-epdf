@@ -13,15 +13,15 @@
   "files": [
     {
       "kind": "group",
-      "path": "Direct PDF Download",
+      "path": "Skip ePDF",
       "children": [
-        { "path": "AppDelegate.swift", "target-membership": [ "Direct PDF Download/compile-sources" ] },
-        { "path": "ViewController.swift", "target-membership": [ "Direct PDF Download/compile-sources" ] },
+        { "path": "AppDelegate.swift", "target-membership": [ "Skip ePDF/compile-sources" ] },
+        { "path": "ViewController.swift", "target-membership": [ "Skip ePDF/compile-sources" ] },
         {
           "kind": "variant-group",
           "name": "Main.storyboard",
           "target-membership": [
-            "Direct PDF Download/resources",
+            "Skip ePDF/resources",
           ],
           "children": [
             {
@@ -29,7 +29,7 @@
             },
           ],
         },
-        { "path": "Assets.xcassets", "target-membership": [ "Direct PDF Download/resources" ] },
+        { "path": "Assets.xcassets", "target-membership": [ "Skip ePDF/resources" ] },
         { "path": "Info.plist" },
         {
           "kind": "group",
@@ -39,7 +39,7 @@
               "kind": "variant-group",
               "name": "Main.html",
               "target-membership": [
-                "Direct PDF Download/resources",
+                "Skip ePDF/resources",
               ],
               "children": [
                 {
@@ -47,51 +47,51 @@
                 },
               ],
             },
-            { "path": "Icon.png", "target-membership": [ "Direct PDF Download/resources" ] },
-            { "path": "Style.css", "target-membership": [ "Direct PDF Download/resources" ] },
-            { "path": "Script.js", "target-membership": [ "Direct PDF Download/resources" ] },
+            { "path": "Icon.png", "target-membership": [ "Skip ePDF/resources" ] },
+            { "path": "Style.css", "target-membership": [ "Skip ePDF/resources" ] },
+            { "path": "Script.js", "target-membership": [ "Skip ePDF/resources" ] },
           ],
         },
       ],
     }, {
       "kind": "group",
-      "path": "Direct PDF Download Extension",
+      "path": "Skip ePDF Extension",
       "children": [
         {
           "kind": "group",
-          "path": "<PROJECT>/Direct PDF Download Extension",
+          "path": "<PROJECT>/Skip ePDF Extension",
           "name": "Resources",
           "children": [
-            { "path": "../../extension/rules.js", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/background.js", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/options.js", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/icons", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/manifest.json", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/options.html", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/content.js", "target-membership": [ "Direct PDF Download Extension/resources" ] },
-            { "path": "../../extension/options.css", "target-membership": [ "Direct PDF Download Extension/resources" ] },
+            { "path": "../../extension/rules.js", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/background.js", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/options.js", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/icons", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/manifest.json", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/options.html", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/content.js", "target-membership": [ "Skip ePDF Extension/resources" ] },
+            { "path": "../../extension/options.css", "target-membership": [ "Skip ePDF Extension/resources" ] },
           ],
         },
-        { "path": "SafariWebExtensionHandler.swift", "target-membership": [ "Direct PDF Download Extension/compile-sources" ] },
+        { "path": "SafariWebExtensionHandler.swift", "target-membership": [ "Skip ePDF Extension/compile-sources" ] },
         { "path": "Info.plist" },
       ],
     }, {
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/Direct PDF Download.app", "id": "6B4CE20E30DD932F00303421", "type": "wrapper.application", "index": false },
-        { "path": "<PRODUCTS>/Direct PDF Download Extension.appex", "id": "6B4CE22930DD933000303421", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Direct PDF Download/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+        { "path": "<PRODUCTS>/Skip ePDF.app", "id": "6B4CE20E30DD932F00303421", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/Skip ePDF Extension.appex", "id": "6B4CE22930DD933000303421", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Skip ePDF/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
       ],
     },
   ],
   "targets": [
     {
-      "name": "Direct PDF Download",
+      "name": "Skip ePDF",
       "id": "6B4CE20D30DD932F00303421",
-      "product": "Products/Direct PDF Download.app",
+      "product": "Products/Skip ePDF.app",
       "product-type": "application",
       "dependencies": [
-        "Direct PDF Download Extension",
+        "Skip ePDF Extension",
       ],
       "build-phases": [
         "compile-sources",
@@ -114,8 +114,8 @@
         "ENABLE_OUTGOING_NETWORK_CONNECTIONS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "Direct PDF Download/Info.plist",
-        "INFOPLIST_KEY_CFBundleDisplayName": "Direct PDF Download",
+        "INFOPLIST_FILE": "Skip ePDF/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Skip ePDF",
         "INFOPLIST_KEY_NSHumanReadableCopyright": "",
         "INFOPLIST_KEY_NSMainStoryboardFile": "Main",
         "INFOPLIST_KEY_NSPrincipalClass": "NSApplication",
@@ -142,9 +142,9 @@
         "SWIFT_VERSION": "5.0",
       },
     }, {
-      "name": "Direct PDF Download Extension",
+      "name": "Skip ePDF Extension",
       "id": "6B4CE22830DD933000303421",
-      "product": "Products/Direct PDF Download Extension.appex",
+      "product": "Products/Skip ePDF Extension.appex",
       "product-type": "app-extension",
       "build-phases": [
         "compile-sources",
@@ -158,8 +158,8 @@
         "ENABLE_HARDENED_RUNTIME": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "Direct PDF Download Extension/Info.plist",
-        "INFOPLIST_KEY_CFBundleDisplayName": "Direct PDF Download Extension",
+        "INFOPLIST_FILE": "Skip ePDF Extension/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Skip ePDF Extension",
         "INFOPLIST_KEY_NSHumanReadableCopyright": "",
         "LD_RUNPATH_SEARCH_PATHS": [
           "$(inherited)",
