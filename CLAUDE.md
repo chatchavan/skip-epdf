@@ -16,6 +16,7 @@ User-facing description, install steps and limits: `README.md`. Design decisions
 
 ## Gotchas
 - The renewal job builds the **last commit** (`git archive HEAD`), not the working folder. Commit only working states.
+- Confirmed by the user in Safari 27.3 (2026-12-24): epdf page and PDF link downloads on a real publisher site, and the extension staying on after a Safari restart.
 - Not yet seen for real: xcodebuild creating a new certificate after expiry (documented for `-allowProvisioningUpdates`), and Safari keeping the extension on after a rebuild with a new certificate.
 - Safari has no `browser.downloads`. The content script fetches the PDF and clicks an `<a download>` with a blob URL. Keep that link out of the DOM, or the page's click handlers see it.
 - A PDF is accepted only if `%PDF-` is in its first 1024 bytes; `/doi/pdf/` can return an HTML viewer.
