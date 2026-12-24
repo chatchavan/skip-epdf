@@ -7,11 +7,16 @@ User-facing description, install steps and limits: `README.md`. Design decisions
 - `tests/webkit/run.sh`: the extension in WebKit's extension engine (`WKWebExtension`) against a fake publisher; no visible window
 - `Ω build Skip ePDF.command`: build, sign, install to `~/Applications`, open the app (`NO_OPEN=1` skips opening, which would take focus)
 
+- `tests/renew.test.sh`: decisions of the certificate renewal job, with a pretend date
+- `launchd/install.sh` / `uninstall.sh`: LaunchAgent `com.local.skip-epdf.renew`, which runs `launchd/renew.sh` daily
+
 ## Layout
 - `extension/`: the extension source. `rules.js` is pure logic shared by `content.js` and `options.js`.
 - `Skip ePDF/`: Xcode project made by `safari-web-extension-packager`. It references each file in `extension/` individually, so a **new file must also be added to `project.xcproj`** (next to the `../../extension/…` entries).
 
 ## Gotchas
+- The renewal job builds the **last commit** (`git archive HEAD`), not the working folder. Commit only working states.
+- Not yet seen for real: xcodebuild creating a new certificate after expiry (documented for `-allowProvisioningUpdates`), and Safari keeping the extension on after a rebuild with a new certificate.
 - Safari has no `browser.downloads`. The content script fetches the PDF and clicks an `<a download>` with a blob URL. Keep that link out of the DOM, or the page's click handlers see it.
 - A PDF is accepted only if `%PDF-` is in its first 1024 bytes; `/doi/pdf/` can return an HTML viewer.
 - The app's bundle id must be a case-exact prefix of the extension's.

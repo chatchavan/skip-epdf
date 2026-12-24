@@ -15,7 +15,15 @@ Needs Xcode with an Apple ID (a free one is enough) and an Apple Development cer
 2. In Safari › Settings › Extensions, turn on **Skip ePDF** and allow it on every website.
 3. In Safari › Settings › Websites › Downloads, set "When visiting other websites" to **Allow**. Otherwise Safari may ask once per site.
 
-The certificate lasts one year. After that, create a new one and build again.
+### Certificate renewal
+
+The certificate lasts one year. `launchd/install.sh` installs a daily check (12:30 and at login) that:
+
+- rebuilds the app when the certificate has expired, or when you've created a newer one in its last 30 days
+- reminds you during the last 14 days
+- notifies you if a rebuild fails, usually because Xcode is signed out of your Apple ID
+
+Log: `~/Library/Logs/SkipEPDF/renew.log`. Run `launchd/install.sh` again if you move this folder; remove the check with `launchd/uninstall.sh`.
 
 ## Settings
 
