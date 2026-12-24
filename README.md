@@ -34,3 +34,7 @@ Click the toolbar button. You can turn each link type off, and add a site the ex
 - `/doi/pdf/` links clicked on *other* sites (e.g. Google Scholar) open in Safari's preview as usual.
 - ⌘-click and other modified clicks aren't intercepted.
 - Added sites must serve the reader and the PDF from the same host.
+
+## License
+
+MIT, see `LICENSE`.
