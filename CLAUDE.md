@@ -18,4 +18,3 @@ User-facing description, install steps and limits: `README.md`. Design decisions
 - The signing team is read from the certificate at build time; don't commit it.
 - In the test harness, pass the extension path as absolute, and set `hasAccessToPrivateData` because the web view uses a non-persistent store. Without it, content scripts silently don't run.
 - curl gets a Cloudflare 403 from Wiley, so real publishers can only be checked in the user's Safari.
-- The bundle id is still `io.github.chatchavan.direct-pdf-download` (the original name). Changing it would make Safari treat the extension as new and drop its settings.

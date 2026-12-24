@@ -9,7 +9,7 @@ import Cocoa
 import SafariServices
 import WebKit
 
-let extensionBundleIdentifier = "io.github.chatchavan.direct-pdf-download.Extension"
+let extensionBundleIdentifier = "io.github.chatchavan.skip-epdf.Extension"
 
 class ViewController: NSViewController, WKNavigationDelegate, WKScriptMessageHandler {
 
